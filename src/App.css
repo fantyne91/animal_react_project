@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+
+    h1{
+        @apply text-3xl font-bold flex justify-center p-8;
+    }
+    h2{
+        @apply text-2xl font-semibold flex text-shadow-xs justify-center p-8;
+    }
+input{
+    @apply border-2 border-gray-300 p-2 rounded-lg w-full bg-white;
+}
